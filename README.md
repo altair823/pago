@@ -2,7 +2,7 @@
 
 Pago는 Markdown으로 쓴 블로그 글, 프로젝트, 케이스 스터디, 이력서를 정적 HTML 사이트로 출판하는 Go 기반 CLI 도구입니다.
 
-> **Warning**
+> [!WARNING]
 > 아직은 초기 개발 단계입니다. 지금 저장소에는 실행 가능한 최소 Go 프로그램만 들어 있고, README는 `docs/pago_requirements_ko_updated.md`의 제품 방향과 MVP 범위를 바탕으로 작성되어 있습니다.
 
 ## Pago가 만들고 싶은 경험
