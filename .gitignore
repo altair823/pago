@@ -1,0 +1,7 @@
+/pago
+/pago.exe
+/dist/
+/public/
+/docs/
+*.log
+.DS_Store
