@@ -1,7 +1,12 @@
 package main
 
-import "fmt"
+import (
+    "context"
+    "os"
+
+    "github.com/altair823/pago/internal/cli"
+)
 
 func main() {
-	fmt.Println("Pago dev")
+    os.Exit(cli.Run(context.Background(), os.Args[1:], os.Stdout, os.Stderr))
 }
